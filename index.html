@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tarushee Jain - Software Developer Portfolio">
+    <title>Tarushee Jain | Software Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">TJ<span>.dev</span></a>
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#resume-section">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="greeting">Hi, my name is</p>
+                <h1 class="name">Tarushee Jain</h1>
+                <h2 class="role">I'm a <span class="typing-text"></span><span class="cursor">&nbsp;</span></h2>
+                <p class="summary">
+                    A passionate student and developer dedicated to building scalable web applications, exploring cloud technologies, and architecting efficient AI solutions.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="https://drive.google.com/file/d/1x8V4TXgN1hzTkyl3uEe5y5cVmSkqH_0A/view?usp=sharing" target="_blank" class="btn btn-secondary">Download Resume <i class="fas fa-download"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <!-- Placeholder using a gradient and icon for now, can be replaced by real photo -->
+                    <div class="profile-placeholder">
+                        <img src="assets/images/profile.png" alt="Tarushee Jain" class="profile-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about">
+                <div class="mouse"></div>
+                <p>Scroll Down</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="section-header">
+            <h2 class="section-title">01. About Me</h2>
+            <div class="line"></div>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Hello! I'm Tarushee Jain, an enthusiastic <strong>Computer Science and Engineering</strong> student pursuing my B.Tech at Lovely Professional University. My journey in tech started with a profound curiosity for solving complex problems and has evolved into a versatile skill set covering frontend mechanics, backend architecture, and cloud deployment.</p>
+                <p>Recently, I completed summer training at Cipher Schools focusing on <strong>Data Structures and Algorithms</strong> using C++, expanding my knowledge while building projects like an AI-powered Mental Health Simulator.</p>
+                <p>Here are a few qualities that define my work ethic:</p>
+                <ul class="qualities-list">
+                    <li><i class="fas fa-caret-right"></i> Problem-Solving Mindset</li>
+                    <li><i class="fas fa-caret-right"></i> Adaptable to New Tech Stacks</li>
+                    <li><i class="fas fa-caret-right"></i> Strong Project Management</li>
+                    <li><i class="fas fa-caret-right"></i> Passionate about UI/UX Excellence</li>
+                </ul>
+            </div>
+            <div class="about-stats">
+                <div class="stat-card glass">
+                    <i class="fas fa-code branch-icon"></i>
+                    <h3>Projects</h3>
+                    <p>5+ Completed</p>
+                </div>
+                <div class="stat-card glass">
+                    <i class="fas fa-graduation-cap branch-icon"></i>
+                    <h3>Education</h3>
+                    <p>B.Tech CSE (Ongoing)</p>
+                </div>
+                <div class="stat-card glass">
+                    <i class="fas fa-award branch-icon"></i>
+                    <h3>Badges</h3>
+                    <p>Silver on HackerRank</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="section-header">
+            <h2 class="section-title">02. My Skills</h2>
+            <div class="line"></div>
+        </div>
+        <div class="skills-grid">
+            
+            <div class="skill-category glass">
+                <div class="category-header">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Programming</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>C</span>
+                    <span>C++</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+            <div class="skill-category glass">
+                <div class="category-header">
+                    <i class="fas fa-globe"></i>
+                    <h3>Web Dev</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>Bootstrap</span>
+                    <span>NodeJS</span>
+                    <span>React JS</span>
+                </div>
+            </div>
+
+            <div class="skill-category glass">
+                <div class="category-header">
+                    <i class="fas fa-cloud"></i>
+                    <h3>Cloud & DevOps</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>AWS CLI</span>
+                    <span>AWS S3</span>
+                    <span>EC2</span>
+                    <span>Route 53</span>
+                    <span>IAM</span>
+                </div>
+            </div>
+
+            <div class="skill-category glass">
+                <div class="category-header">
+                    <i class="fas fa-tools"></i>
+                    <h3>Tools & Tech</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>MySQL</span>
+                    <span>VS Code</span>
+                    <span>Git</span>
+                    <span>Gemini API</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="section-header">
+            <h2 class="section-title">03. Featured Projects</h2>
+            <div class="line"></div>
+        </div>
+        <div class="project-grid">
+            
+            <!-- Project 1 -->
+            <div class="project-card glass">
+                <div class="project-content">
+                    <div class="project-top">
+                        <div class="folder-icon"><i class="far fa-folder-open"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/TarusheeJain11/splitwise-clone" target="_blank" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                            <a href="https://spl-two.vercel.app/" target="_blank" aria-label="External Link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Splitwise Clone</h3>
+                    <p class="project-desc">A backend-based expense management application inspired by Splitwise. Supports group creation, expense addition, and automatic balance calculation, enabling users to view dues and settle debts seamlessly.</p>
+                </div>
+                <ul class="project-tech">
+                    <li>Backend</li>
+                    <li>Database</li>
+                    <li>REST API</li>
+                </ul>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card glass">
+                <div class="project-content">
+                    <div class="project-top">
+                        <div class="folder-icon"><i class="far fa-folder-open"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/TarusheeJain11/Solecraft-server" target="_blank" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                            <a href="https://solecraft-ten.vercel.app/" target="_blank" aria-label="Live Project"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">SoleCraft Server</h3>
+                    <p class="project-desc">A scalable backend service for an e-commerce shoe platform handling product management, user authentication, order processing, and secure payment integration with inventory tracking.</p>
+                </div>
+                <ul class="project-tech">
+                    <li>Node.js</li>
+                    <li>REST API</li>
+                    <li>Database</li>
+                </ul>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card glass">
+                <div class="project-content">
+                    <div class="project-top">
+                        <div class="folder-icon"><i class="far fa-folder-open"></i></div>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">AI Mental Health Chatbot</h3>
+                    <p class="project-desc">An interactive chatbot application designed to simulate mental health support, utilizing Google AI APIs for dynamic, empathetic text generation.</p>
+                </div>
+                <ul class="project-tech">
+                    <li>Gemini API</li>
+                    <li>JS/Node</li>
+                    <li>CSS Animations</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Certificates & Achievements Section -->
+    <section id="certificates" class="certificates section">
+        <div class="section-header">
+            <h2 class="section-title">04. Milestones</h2>
+            <div class="line"></div>
+        </div>
+
+        <div class="milestones-container">
+            <div class="column">
+                <h3 class="sub-heading"><i class="fas fa-certificate text-accent"></i> Certifications</h3>
+                <div class="timeline">
+                    <div class="timeline-item glass">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4><a href="https://drive.google.com/file/d/1GRmQZpAs0W8wcW1UQm-9ik0pE1MWq8Gc/view?usp=sharing" target="_blank">Master Generative AI Course by Udemy <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a></h4>
+                            <span class="timeline-date">Udemy | 2025</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item glass">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4><a href="https://drive.google.com/file/d/1GRmQZpAs0W8wcW1UQm-9ik0pE1MWq8Gc/view?usp=sharing" target="_blank">AI Essentials for Beginners <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a></h4>
+                            <span class="timeline-date">Udemy | Jan '25 - Mar '25</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item glass">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4><a href="https://drive.google.com/file/d/1TYRQLW3e1bI_q5l_-ce9UJnmiFRnbiF7/view?usp=sharing" target="_blank">DSA and CPP Certification <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a></h4>
+                            <span class="timeline-date">Cipher School | Aug '24 - Oct '24</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item glass">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4><a href="https://drive.google.com/file/d/1AaP6g5TrNs7Q2dv-LnDBa0o4izOFYj8P/view?usp=sharing" target="_blank">Computational Theory by Infosys <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a></h4>
+                            <span class="timeline-date">Free Code Camp | Jun '25 - Jul '25</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="column">
+                <h3 class="sub-heading"><i class="fas fa-trophy text-accent"></i> Achievements</h3>
+                <div class="timeline">
+                    
+                    <div class="timeline-item glass">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>3 Star Silver Badge (C++)</h4>
+                            <span class="timeline-date">HackerRank | Jul '25 - Aug '25</span>
+                            <p class="timeline-desc">Achieved a 73-point score for advanced problem solving.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item glass">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Cloud Hackathon Finalist</h4>
+                            <span class="timeline-date">Jun '25 - Jul '25</span>
+                            <p class="timeline-desc">Shortlisted for the final round and mentored by cloud computing industry experts.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume-section" class="resume section">
+        <div class="section-header centered">
+            <h2 class="section-title">05. Resume</h2>
+            <div class="line"></div>
+        </div>
+        <div class="resume-container glass">
+            <div class="resume-content">
+                <i class="fas fa-file-pdf resume-icon"></i>
+                <h3>Curriculum Vitae</h3>
+                <p>Feel free to download or preview my resume to learn more about my background and experience.</p>
+                <div class="resume-actions">
+                    <a href="https://drive.google.com/file/d/1x8V4TXgN1hzTkyl3uEe5y5cVmSkqH_0A/view?usp=sharing" target="_blank" class="btn btn-primary">Preview Resume <i class="fas fa-eye"></i></a>
+                    <a href="https://drive.google.com/file/d/1x8V4TXgN1hzTkyl3uEe5y5cVmSkqH_0A/view?usp=sharing" target="_blank" class="btn btn-secondary">Download PDF <i class="fas fa-download"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="section-header centered">
+            <h2 class="section-title">06. What's Next?</h2>
+            <h3 class="contact-subtitle">Get In Touch</h3>
+        </div>
+
+        <div class="contact-container">
+            <p class="contact-text">Currently looking for new opportunities as a Software Engineer. Whether you have a question, a project proposal, or just want to say hi, my inbox is always open!</p>
+            
+            <div class="contact-cards">
+                <a href="mailto:jaintarushee@gmail.com" class="contact-card glass">
+                    <i class="fas fa-envelope"></i>
+                    <span>jaintarushee@gmail.com</span>
+                </a>
+                <a href="tel:+919110053155" class="contact-card glass">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+91-9110053155</span>
+                </a>
+                <a href="https://linkedin.com/in/tarushee-jain/" target="_blank" class="contact-card glass">
+                    <i class="fab fa-linkedin-in"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/TarusheeJain11" target="_blank" class="contact-card glass">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+            </div>
+
+            <!-- Form -->
+            <form class="contact-form glass" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" required placeholder="Name">
+                    <label for="name">Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required placeholder="Email">
+                    <label for="email">Email</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" required placeholder="Message"></textarea>
+                    <label for="message">Message</label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-socials">
+            <a href="https://github.com/TarusheeJain11" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/tarushee-jain/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:jaintarushee@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p class="copyright">Designed & Built by <span class="text-accent">Tarushee Jain</span></p>
+        <p class="copyright-year">&copy; 2026 All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
